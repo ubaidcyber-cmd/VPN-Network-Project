@@ -1,12 +1,17 @@
-# VPN-Network-Project
-VPN Configuration and Network Security Practical Documentation using Cisco Packet Tracer.
-VPN Network Project
+# VPN Network Project
 
-Project Overview
+> VPN configuration and network security practical documentation using Cisco Packet Tracer.
+
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco-Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![Topic](https://img.shields.io/badge/Topic-VPN-0A66C2?style=flat-square)
+
+📄 **[Read the full practical documentation (PDF)](VPN_Project_Documentation.pdf)**
+
+## Project Overview
 
 This project covers Virtual Private Network (VPN) fundamentals and secure network connectivity through practical documentation.
 
-Objectives
+## Objectives
 
 - Understand VPN fundamentals.
 - Learn how VPN technology works.
@@ -14,13 +19,13 @@ Objectives
 - Explore VPN configuration concepts.
 - Learn the importance of encryption and privacy in networking.
 
-Tools Used
+## Tools Used
 
 - Cisco Packet Tracer
 - Networking Devices
 - Routers
 
-Key Concepts
+## Key Concepts
 
 - Virtual Private Network (VPN)
 - Secure Communication
@@ -29,23 +34,18 @@ Key Concepts
 - Network Security
 - Remote Connectivity
 
-Practical Learning
+## Practical Learning
 
 Studied VPN concepts and their role in establishing secure communication between networks.
 
-Learning Outcomes
+## Learning Outcomes
 
 - Understanding VPN technology.
 - Knowledge of secure network connectivity.
 - Understanding VPN tunneling and encryption concepts.
 - Basic network security knowledge.
 
-Documentation
+## Author
 
-Refer to the uploaded VPN Practical Documentation PDF.
-
-Author
-
-Ubaid ur Raza
-
-Cyber Security Student | Networking & Cybersecurity Learner
+**Ubaid Ur Raza** · Cyber Security Student | Networking & Cybersecurity Learner
+[GitHub profile](https://github.com/ubaidcyber-cmd)
